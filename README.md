@@ -1,5 +1,10 @@
 # EduPro — Course Demand & Revenue Intelligence
 
+## GitHub Actions
+
+[![CI](https://github.com/krishankantpandey359-droid/EduPro-Course-Demand-Revenue-Forecasting/actions/workflows/project-checks.yml/badge.svg?branch=main)](https://github.com/krishankantpandey359-droid/EduPro-Course-Demand-Revenue-Forecasting/actions/workflows/project-checks.yml)
+
+
 A Python and Streamlit portfolio project for analysing course demand and revenue using the EduPro project tables. The bundled Users table is an independently generated synthetic placeholder table. Other supplied tables have not had their provenance and publication rights independently verified.
 
 ## Included Source Data
@@ -195,7 +200,3 @@ The structure above summarizes the main project files. The repository also inclu
 EduPro provides an exploratory workflow for analysing recorded course demand and revenue. It combines data-quality checks, course and category summaries, dashboard exploration, and regression baseline comparisons.
 
 The current results indicate that enrollment prediction needs further improvement. Revenue models show stronger reported R² values, but their reliability for future periods remains to be established. The project should therefore be treated as an analytical starting point until data quality, feature construction, and chronological forecasting performance have been verified.
-
-## Latest GitHub Actions validation
-
-Latest successful main-branch workflow checked on 26 November 2026: [GitHub Actions run #45799437352](https://github.com/krishankantpandey359-droid/EduPro-Course-Demand-Revenue-Forecasting/actions/runs/45799437352). This run verifies the configured project checks; it does not replace manual testing outside CI.
