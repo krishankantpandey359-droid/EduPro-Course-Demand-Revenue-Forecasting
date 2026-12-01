@@ -13,8 +13,8 @@ jobs:
   test-and-smoke:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.11"
           cache: "pip"
@@ -28,7 +28,7 @@ jobs:
       - name: Run chronological backtest on bundled EduPro data
         run: python scripts/run_chronological_backtest.py --test-months 3
       - name: Upload chronological backtest report
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: edupro-chronological-backtest
           path: |
