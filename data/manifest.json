@@ -3,15 +3,20 @@
     "file": "Users.csv",
     "rows": 3000,
     "source": "Independently generated synthetic placeholder records; stable UserID keys retained for transaction referential integrity.",
-    "privacy": "UserName placeholders and example.invalid email addresses; no real user contact data."
+    "privacy": "UserName placeholders and example.invalid email addresses; no real user contact data.",
+    "provenance_status": "synthetic placeholder records generated for this repository."
   },
   "Courses": {
     "file": "Courses.csv",
-    "rows": 60
+    "rows": 60,
+    "source": "Supplied project table; original publisher, download URL, version and redistribution licence have not been independently verified.",
+    "provenance_status": "unverified"
   },
   "Transactions": {
     "file": "Transactions.csv",
-    "rows": 10000
+    "rows": 10000,
+    "source": "Supplied project table; original publisher, download URL, version and redistribution licence have not been independently verified.",
+    "provenance_status": "unverified"
   },
   "Teachers": {
     "file": "Teachers.csv",
@@ -25,6 +30,7 @@
       "YearsOfExperience",
       "TeacherRating"
     ],
-    "source": "Copied from user-provided Teachers table in conversation."
+    "source": "Copied from user-provided Teachers table in conversation.",
+    "provenance_status": "user-provided table; original publisher and redistribution licence not independently verified."
   }
 }
