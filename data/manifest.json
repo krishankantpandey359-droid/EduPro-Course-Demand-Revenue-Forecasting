@@ -49,15 +49,15 @@
       "YearsOfExperience",
       "TeacherRating"
     ],
-    "source": "Copied from user-provided Teachers table in conversation.",
-    "provenance_status": "user-provided table; original publisher and redistribution licence not independently verified.",
+    "source": "User-provided table. Original publisher and redistribution licence not independently verified.",
+    "provenance_status": "unverified",
     "file_size_bytes": 3278,
     "sha256": "3229c62f29e2cc89558ccf3d492208fc84f63ef0a31a69b8365e766bc82e40e8",
     "git_blob_sha": "2379bf5b2a49817d96f261d739c23f97566ae8fa",
     "retrieved_date": null,
     "dataset_version": null,
     "licence_status": "unverified",
-    "redistribution_permission": "unverified"
-  },
-  "manifest_note": "Hashes fingerprint the committed CSV bytes only. They do not establish publisher, source revision, retrieval date, licensing, or redistribution permission."
+    "redistribution_permission": "unverified",
+    "source_note": "Copied from user-provided Teachers table in conversation."
+  }
 }
