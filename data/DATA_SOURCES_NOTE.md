@@ -22,3 +22,8 @@
 - These controls apply to the Data Explorer, not to arbitrary copies of the source files.
 
 Do not describe the whole dataset as independently verified or licensed. The synthetic Users table is a privacy-safe demonstration replacement, not evidence that the remaining supplied tables have verified provenance.
+
+
+## Committed-file integrity fingerprints
+
+`data/manifest.json` records the byte size, SHA-256 and Git blob SHA for each bundled CSV. The original retrieval dates and upstream revisions remain unknown where not documented. A matching checksum proves only that a particular file has not changed relative to its recorded fingerprint; it does not establish who published the data, whether the data is accurate, or whether redistribution is permitted. The supplied Teachers, Courses and Transactions tables remain marked as provenance- and licence-unverified.
