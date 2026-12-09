@@ -18,7 +18,7 @@ Source CSVs are preserved; derived fields are produced at runtime and do not ove
 
 ## Demonstration data and safe display
 
-The project owner confirms that names, email-like values, phone-like values, and identifiers are dummy values created for this portfolio project. This statement does not establish the source or redistribution licence of every other dataset field. The Streamlit Data Explorer redacts columns whose names identify email, phone, mobile, or telephone contact information from both on-screen previews and CSV downloads. Original source CSVs are preserved unchanged in the repository.
+Only the Users table is independently generated as a synthetic replacement: its names are non-personal placeholders, email addresses use the reserved `.invalid` domain, and its demographic fields are generated demo values. The provenance and publication rights of the supplied Teachers, Courses, and Transactions tables have not been independently verified. Masking teacher-name and contact-like columns in the Streamlit Data Explorer is a display safeguard, not evidence that those source values are dummy data. The Data Explorer redacts columns whose names identify email, phone, mobile, or telephone contact information from both on-screen previews and CSV downloads. Original source CSVs are preserved unchanged in the repository.
 
 ## Transaction date format
 

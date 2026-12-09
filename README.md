@@ -109,7 +109,7 @@ Text values in `Transactions.TransactionDate` use the explicit day/month/year fo
 
 ## Data Integrity and Interpretation
 
-The analysis is based on the EduPro project dataset. Person-like fields are dummy values and the results should be interpreted as project analysis, not as verified performance of a real company or real individuals.
+The Users table is an independently generated synthetic replacement with non-personal placeholders. The provenance and publication rights of the supplied Teachers, Courses, and Transactions tables have not been independently verified. Do not assume that person-like fields in those tables are dummy values, or interpret the analysis as verified performance of a real company or real individuals.
 
 Derived values are calculated from the source tables:
 
