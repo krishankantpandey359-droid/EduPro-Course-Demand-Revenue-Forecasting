@@ -4,19 +4,38 @@
     "rows": 3000,
     "source": "Independently generated synthetic placeholder records; stable UserID keys retained for transaction referential integrity.",
     "privacy": "UserName placeholders and example.invalid email addresses; no real user contact data.",
-    "provenance_status": "synthetic placeholder records generated for this repository."
+    "provenance_status": "synthetic placeholder records generated for this repository.",
+    "file_size_bytes": 177039,
+    "sha256": "b8fbe78f30ecd4a65f78980d587d3b9e87d893c66e89ee3cc9ae475bed7508ea",
+    "git_blob_sha": "59abd25da78fd624f8e8461866dd0356f8e550b1",
+    "retrieved_date": null,
+    "dataset_version": null
   },
   "Courses": {
     "file": "Courses.csv",
     "rows": 60,
     "source": "Supplied project table; original publisher, download URL, version and redistribution licence have not been independently verified.",
-    "provenance_status": "unverified"
+    "provenance_status": "unverified",
+    "file_size_bytes": 4428,
+    "sha256": "de10a03d5890f8108537b29f7d893bf0efece7d8b463e7ddbf1eb308e702ea43",
+    "git_blob_sha": "f32faa93f21552b038343ae2b3c9b377110726ca",
+    "retrieved_date": null,
+    "dataset_version": null,
+    "licence_status": "unverified",
+    "redistribution_permission": "unverified"
   },
   "Transactions": {
     "file": "Transactions.csv",
     "rows": 10000,
     "source": "Supplied project table; original publisher, download URL, version and redistribution licence have not been independently verified.",
-    "provenance_status": "unverified"
+    "provenance_status": "unverified",
+    "file_size_bytes": 555648,
+    "sha256": "3f27462504139f40855a97a6d743e4c2ba852e6576cfd1652d37f79f4f1d1db7",
+    "git_blob_sha": "1cd5c0e66b75b07d8a6a41fddd0236ddc2ac717c",
+    "retrieved_date": null,
+    "dataset_version": null,
+    "licence_status": "unverified",
+    "redistribution_permission": "unverified"
   },
   "Teachers": {
     "file": "Teachers.csv",
@@ -30,7 +49,15 @@
       "YearsOfExperience",
       "TeacherRating"
     ],
-    "source": "Copied from user-provided Teachers table in conversation.",
-    "provenance_status": "user-provided table; original publisher and redistribution licence not independently verified."
+    "source": "User-provided table. Original publisher and redistribution licence not independently verified.",
+    "provenance_status": "unverified",
+    "file_size_bytes": 3278,
+    "sha256": "3229c62f29e2cc89558ccf3d492208fc84f63ef0a31a69b8365e766bc82e40e8",
+    "git_blob_sha": "2379bf5b2a49817d96f261d739c23f97566ae8fa",
+    "retrieved_date": null,
+    "dataset_version": null,
+    "licence_status": "unverified",
+    "redistribution_permission": "unverified",
+    "source_note": "Copied from user-provided Teachers table in conversation."
   }
 }

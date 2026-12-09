@@ -14,7 +14,7 @@ A Python and Streamlit portfolio project for analysing course demand and revenue
 - `data/Courses.csv` — 60 rows
 - `data/Transactions.csv` — 10,000 rows
 
-These files contain the project tables used by the application. The Users table contains generated placeholder records, with reserved `.invalid` email addresses. User IDs are retained to preserve transaction references. See [data/DATA_SOURCES_NOTE.md](data/DATA_SOURCES_NOTE.md) for the scope and limitations of this privacy change.
+These files contain the project tables used by the application. The Users table contains generated placeholder records, with reserved `.invalid` email addresses. User IDs are retained to preserve transaction references. See [data/DATA_SOURCES_NOTE.md](data/DATA_SOURCES_NOTE.md) for the scope and limitations of this privacy change. The `data/manifest.json` file also records SHA-256 and Git blob fingerprints for the exact committed CSV bytes; these hashes do not establish original source provenance or reuse rights.
 
 ## Source-data handling
 
