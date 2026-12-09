@@ -202,6 +202,6 @@ EduPro provides an exploratory workflow for analysing recorded course demand and
 The current results indicate that enrollment prediction needs further improvement. Revenue models show stronger reported R² values, but their reliability for future periods remains to be established. The project should therefore be treated as an analytical starting point until data quality, feature construction, and chronological forecasting performance have been verified.
 
 
-## Latest GitHub Actions validation
+## GitHub Actions validation
 
-Latest successful main-branch GitHub Actions run verified on 5 December 2026: [run #46626567204](https://github.com/krishankantpandey359-droid/EduPro-Course-Demand-Revenue-Forecasting/actions/runs/46626567204). This confirms the configured automated checks for that commit, not every manual or deployment feature.
+Check the [GitHub Actions workflow history](https://github.com/krishankantpandey359-droid/EduPro-Course-Demand-Revenue-Forecasting/actions/workflows/project-checks.yml) for the latest run and its commit. A successful run confirms only the configured automated checks for that commit, not every manual or deployment feature.

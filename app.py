@@ -34,7 +34,7 @@ def load_project_sheets(upload):
 def render_integrity_check(sheets):
     """Display source-sheet audit results and stop if required sheets are absent."""
     st.subheader("Data integrity check")
-    st.dataframe(audit(sheets), use_container_width=True, hide_index=True)
+    st.dataframe(audit(sheets), width="stretch", hide_index=True)
 
     missing_sheets = [
         sheet_name
@@ -95,7 +95,7 @@ def render_overview(monthly, category):
             y="EnrollmentCount",
             title="Recorded enrollments by category",
         )
-        st.plotly_chart(enrollment_chart, use_container_width=True)
+        st.plotly_chart(enrollment_chart, width="stretch")
 
     with right:
         revenue_chart = px.bar(
@@ -104,7 +104,7 @@ def render_overview(monthly, category):
             y="CourseRevenue",
             title="Recorded revenue by category",
         )
-        st.plotly_chart(revenue_chart, use_container_width=True)
+        st.plotly_chart(revenue_chart, width="stretch")
 
     if not monthly.empty:
         monthly_chart = px.line(
@@ -114,7 +114,7 @@ def render_overview(monthly, category):
             markers=True,
             title="Historical monthly revenue",
         )
-        st.plotly_chart(monthly_chart, use_container_width=True)
+        st.plotly_chart(monthly_chart, width="stretch")
 
 
 def render_course_analysis(course_features):
@@ -129,7 +129,7 @@ def render_course_analysis(course_features):
         hover_name="CourseName",
         title="Course demand vs revenue",
     )
-    st.plotly_chart(demand_chart, use_container_width=True)
+    st.plotly_chart(demand_chart, width="stretch")
 
     display_columns = [
         "CourseID",
@@ -146,12 +146,12 @@ def render_course_analysis(course_features):
         "CourseRevenue",
         ascending=False,
     )
-    st.dataframe(course_table, use_container_width=True, hide_index=True)
+    st.dataframe(course_table, width="stretch", hide_index=True)
 
 
 def render_categories(category):
     """Render category summaries and average course ratings."""
-    st.dataframe(category, use_container_width=True, hide_index=True)
+    st.dataframe(category, width="stretch", hide_index=True)
 
     rating_chart = px.bar(
         category,
@@ -159,7 +159,7 @@ def render_categories(category):
         y="AverageCourseRating",
         title="Average course rating by category",
     )
-    st.plotly_chart(rating_chart, use_container_width=True)
+    st.plotly_chart(rating_chart, width="stretch")
 
 
 def render_model_comparison(transactions, courses):
@@ -177,7 +177,7 @@ def render_model_comparison(transactions, courses):
             ):
                 scores = fit_all(transactions, courses, test_months=3)
 
-            st.dataframe(scores, use_container_width=True, hide_index=True)
+            st.dataframe(scores, width="stretch", hide_index=True)
             st.download_button(
                 "Download chronological backtest CSV",
                 scores.to_csv(index=False).encode(),
@@ -219,7 +219,7 @@ def render_data_explorer(teachers, courses, transactions, course_features):
     if selected_name == "Transactions":
         safe_table = mask_user_identifiers(safe_table)
 
-    st.dataframe(safe_table, use_container_width=True, hide_index=True)
+    st.dataframe(safe_table, width="stretch", hide_index=True)
     filename = selected_name.lower().replace(" ", "_") + ".csv"
     st.download_button(
         "Download selected table CSV (personal fields masked)",
